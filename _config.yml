@@ -26,7 +26,7 @@ description: 다양한 도전과 경험을 즐기는 ENFJ 개발자의 성장 �
 
 # Fill in the protocol & hostname for your site.
 # E.g. 'https://username.github.io', note that it does not end with a '/'.
-url: "https://JIEUN24.github.io"
+url: "https://jieun24.github.io"
 
 github:
   username: JIEUN24 # change to your GitHub username
@@ -195,6 +195,15 @@ defaults:
     values:
       layout: page
       permalink: /:title/
+  # Exclude site verification files from sitemap
+  - scope:
+      path: "googlef5d47caaf9c5eb98.html"
+    values:
+      sitemap: false
+  - scope:
+      path: "navercd3c4c6148c0c9456938022673e33ed3.html"
+    values:
+      sitemap: false
 
 sass:
   style: compressed
